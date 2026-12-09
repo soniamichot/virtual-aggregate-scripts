@@ -1,7 +1,7 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-*  
+/*
  * This file is part of: 
  *  "Virtual stone creation and assembly whit realistic shape and phisics interactions.", 2017-2018
  *  

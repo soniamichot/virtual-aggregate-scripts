@@ -26,3 +26,7 @@ Sonia Michot and Santiago Dopazo (2017–2018).
 ## Licence
 
 Released under the GNU General Public License v3.0. See the `LICENSE` file.
+
+## Note
+
+Requires the MathNet.Numerics library
